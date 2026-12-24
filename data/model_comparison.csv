@@ -29,3 +29,11 @@ s6,ft_r1,100.4,mx
 s6,ft_r2,,missing
 s6,ft_r3,153.9,fwd
 s6,ft_r4,147.7,mx
+s3,ft_r5,297.7,mx
+s3,ft_r6,300.3,mx
+s4,ft_r5,218.3,mx
+s4,ft_r6,225.5,mx
+s1,ft_r5,270.1,mx
+s2,ft_r5,150.0,rev
+s5,ft_r5,146.5,mx
+s6,ft_r5,118.8,fwd
