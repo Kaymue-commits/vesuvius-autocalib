@@ -54,6 +54,16 @@ PHerc1545-seed_g,base,18.5,fwd
 s1,w035_human,230.6,mx
 s6,w035_human,121.8,fwd
 s2,w035_human,140.7,fwd
+s1,masked,ev_r3 115.2 / ev_r4 142.6 / ev_r5 167.8 / humev 43.3,rev
+s2,masked,humev 73.4,rev
+s3,masked,r4 100.5 / r5 176.7 / r6 187.0 / r7 177.2 / r8 168.9 / r9 161.1 / humev 15.4 / mix 51.4,fwd
+s4,masked,r5 98.5 / r6 130.6 / r7 136.0 / r8 160.5 / r9 150.8 / humev 61.9 / mix 31.2,rev
+s5,masked,r3 99.8 / r4 93.1 / r5 99.6 / humev 35.6 / mix 0.0,rev
+p1545-seed_a,masked,ft1545 194.0,mx
+p1545-seed_d,masked,ft1545 123.3 / base 75.4,fwd
+p1545-seed_e,masked,ft1545 132.8 / base 99.6,fwd
+p1545-seed_f,masked,ft1545 285.6 / mix 157.8 / base 150.8,rev
+p1545-seed_g,masked,ft1545 11.2 / base 7.4,mx
 s3,w035_human,239.2,mx
 s4,w035_human,99.8,fwd
 s5,w035_human,67.2,mx
