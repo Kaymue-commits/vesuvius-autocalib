@@ -46,3 +46,19 @@ An on-prem ollama build without qwen2.5-vl architecture support cannot load
 vision GGUFs — verify VLM architecture support before planning automated
 letter triage. (gemma3 in the same build was also registered as
 completion-only, i.e. no vision template.)
+
+## 7. Cross-scroll pseudo-label self-training on PHerc1545 (Dec 31)
+
+Applying the 0800 self-training protocol unchanged to PHerc1545 seeds
+(base reader-v3, pos-q 0.995 / neg-q 0.60, 2000 steps on 5 seed surfaces):
+
+- seed_f structure score 18.3 -> 146.0 (8x), seed_a 18.5 -> 85.4.
+- BUT visual inspection of the band renders: unorganized blobs of varying
+  size/direction, no line rhythm, no stroke morphology. The score gain is
+  contrast amplification of density anomalies, not letter discovery.
+- Confound: 3 of 7 seed surface renders were empty/blank (score 0.0), so the
+  iterate partially amplified rendering artifacts as well.
+
+Conclusion: on a scroll with NO confirmed ink signal, self-training is a
+contrast amplifier, not a detector. Human-anchor labels (w035) or an
+independently-verified ink region are required before iterating on a new scroll.
