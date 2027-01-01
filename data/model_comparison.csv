@@ -52,7 +52,8 @@ PHerc1545-seed_f,base,18.3,fwd
 PHerc1545-seed_f,ft1545_r1,146.0,mx
 PHerc1545-seed_g,base,18.5,fwd
 s1,w035_human,230.6,mx
-s2,w035_human,,pending_oom
+s6,w035_human,121.8,fwd
+s2,w035_human,140.7,fwd
 s3,w035_human,239.2,mx
 s4,w035_human,99.8,fwd
 s5,w035_human,67.2,mx
