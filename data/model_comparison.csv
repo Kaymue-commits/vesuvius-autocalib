@@ -37,3 +37,17 @@ s1,ft_r5,270.1,mx
 s2,ft_r5,150.0,rev
 s5,ft_r5,146.5,mx
 s6,ft_r5,118.8,fwd
+s3,ft_r7,295.0,mx
+s4,ft_r7,254.7,fwd
+s3,ft_r8,297.8,mx
+s4,ft_r8,280.8,mx
+PHerc1545-seed_a,base,18.5,fwd
+PHerc1545-seed_a,ft1545_r1,85.4,mx
+PHerc1545-seed_b,base,0.0,
+PHerc1545-seed_c,base,0.0,
+PHerc1545-seed_d,base,16.2,fwd
+PHerc1545-seed_d,ft1545_r1,0.0,
+PHerc1545-seed_e,base,18.4,rev
+PHerc1545-seed_f,base,18.3,fwd
+PHerc1545-seed_f,ft1545_r1,146.0,mx
+PHerc1545-seed_g,base,18.5,fwd
